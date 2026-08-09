@@ -1,0 +1,89 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111014;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.signup-form {
+  width: 450px;
+  max-width: 100%;
+  background: #ffffff;
+  border: 2px solid #e87878;
+  padding: 25px 18px;
+  text-align: left;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 14px;
+  color: #333;
+}
+
+.form-group input {
+  width: 100%;
+  height: 32px;
+  padding: 6px 9px;
+  border: 1px solid #777;
+  border-radius: 3px;
+  font-size: 13px;
+  outline: none;
+}
+
+.form-group input:focus {
+  border-color: #555;
+}
+
+.error {
+  color: #d87979;
+  font-size: 12px;
+  margin: 6px 0 0;
+}
+
+.success {
+  color: #159447;
+  font-size: 13px;
+  margin: 0 0 18px;
+}
+
+.signup-form button {
+  width: 120px;
+  height: 30px;
+  background: #ffffff;
+  color: #222;
+  border: 1px solid #777;
+  border-radius: 3px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.signup-form button:hover {
+  background: #f2f2f2;
+}
+
+@media (max-width: 500px) {
+  .container {
+    padding: 15px;
+  }
+
+  .signup-form {
+    width: 100%;
+    padding: 22px 15px;
+  }
+}
